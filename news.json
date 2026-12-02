@@ -1,62 +1,14 @@
 {
-  "generated_at": "2026-12-01T13:00:03.336Z",
+  "generated_at": "2026-12-02T13:00:03.050Z",
   "count": 50,
   "articles": [
-    {
-      "headline": "Designed for a Dead Language",
-      "deck": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In 1788, Prussia introduced ",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
-    {
-      "headline": "Good designers, bad websites: a proposal",
-      "deck": "I want to discuss accessibility because it is the most important thing for making websites. Other A List Apart articles give you innovation and insight. This article will give you homework. These are just my personal vie",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
-    {
-      "headline": "Design for Amiability: Lessons from Vienna",
-      "deck": "Today’s web is not always an amiable place. Sites greet you with a popover that demands assent to their cookie policy, and leave you with Taboola ads promising “One Weird Trick!” to cure your ailments. Social media sites",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
-    {
-      "headline": "Design Dialects: Breaking the Rules, Not the System",
-      "deck": "&#8220;Language is not merely a set of unrelated sounds, clauses, rules, and meanings; it is a totally coherent system bound to context and behavior.&#8221; — Kenneth L. Pike The web has accents. So should our design sys",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
-    {
-      "headline": "An Holistic Framework for Shared Design Leadership",
-      "deck": "Picture this: You’re in a meeting room at your tech company, and two people are having what looks like the same conversation about the same design problem. One is talking about whether the team has the right skills to ta",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/an-holistic-framework-for-shared-design-leadership/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
-    {
-      "headline": "From Beta to Bedrock: Build Products that Stick.",
-      "deck": "As a product builder over too many years to mention, I&#8217;ve lost count of the number of times I&#8217;ve seen promising ideas go from zero to hero in a few weeks, only to fizzle out within months. Financial products,",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/from-beta-to-bedrock-build-products-that-stick/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
-    },
     {
       "headline": "User Research Is Storytelling",
       "deck": "Ever since I was a boy, I’ve been fascinated with movies. I loved the characters and the excitement—but most of all the stories. I wanted to be an actor. And I believed that I’d get to do the things that Indiana Jones di",
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/user-research-is-storytelling/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "To Ignite a Personalization Practice, Run this Prepersonalization Workshop",
@@ -64,7 +16,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/prepersonalization-workshop/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "The Wax and the Wane of the Web",
@@ -72,7 +24,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/the-wax-and-the-wane-of-the-web/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Opportunities for AI in Accessibility",
@@ -80,7 +32,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "I am a creative.",
@@ -88,7 +40,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/i-am-a-creative/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Humility: An Essential Value",
@@ -96,7 +48,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/humility-an-essential-value/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Personalization Pyramid: A Framework for Designing with User Data",
@@ -104,7 +56,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/personalization-pyramid/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Mobile-First CSS: Is It Time for a Rethink?",
@@ -112,7 +64,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/mobile-first-css-is-it-time-for-a-rethink/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Designers, (Re)define Success First",
@@ -120,7 +72,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/redefine-success-first/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Breaking Out of the Box",
@@ -128,7 +80,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/breaking-out-of-the-box/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "How to Sell UX Research with Two Simple Questions",
@@ -136,7 +88,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/how-to-sell-ux-research/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "A Content Model Is Not a Design System",
@@ -144,7 +96,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/a-content-model-is-not-a-design-system/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Design for Safety, An Excerpt",
@@ -152,7 +104,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/design-for-safety-excerpt/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
       "headline": "Sustainable Web Design, An Excerpt",
@@ -160,247 +112,295 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/sustainable-web-design-excerpt/",
-      "pubDate": "2026-12-01T13:00:03.272Z"
+      "pubDate": "2026-12-02T13:00:03.025Z"
     },
     {
-      "headline": "Top 7 AI Developer Tools You Should Be Using in 2027",
-      "deck": "Developers adopted AI at record speed and trust it almost nowhere. These seven tools are how you close that gap.Continue reading on Towards AI »",
+      "headline": "Designed for a Dead Language",
+      "deck": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In 1788, Prussia introduced ",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/designed-for-a-dead-language/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "Good designers, bad websites: a proposal",
+      "deck": "I want to discuss accessibility because it is the most important thing for making websites. Other A List Apart articles give you innovation and insight. This article will give you homework. These are just my personal vie",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "Design for Amiability: Lessons from Vienna",
+      "deck": "Today’s web is not always an amiable place. Sites greet you with a popover that demands assent to their cookie policy, and leave you with Taboola ads promising “One Weird Trick!” to cure your ailments. Social media sites",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "Design Dialects: Breaking the Rules, Not the System",
+      "deck": "&#8220;Language is not merely a set of unrelated sounds, clauses, rules, and meanings; it is a totally coherent system bound to context and behavior.&#8221; — Kenneth L. Pike The web has accents. So should our design sys",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "An Holistic Framework for Shared Design Leadership",
+      "deck": "Picture this: You’re in a meeting room at your tech company, and two people are having what looks like the same conversation about the same design problem. One is talking about whether the team has the right skills to ta",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/an-holistic-framework-for-shared-design-leadership/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "From Beta to Bedrock: Build Products that Stick.",
+      "deck": "As a product builder over too many years to mention, I&#8217;ve lost count of the number of times I&#8217;ve seen promising ideas go from zero to hero in a few weeks, only to fizzle out within months. Financial products,",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/from-beta-to-bedrock-build-products-that-stick/",
+      "pubDate": "2026-12-02T13:00:03.024Z"
+    },
+    {
+      "headline": "[Day 51/100] Microsoft GraphRAG: Global Questions That Vector Search Can’t Answer",
+      "deck": "How GraphRAG&#x2019;s entity graph, Leiden communities, and pre-written summaries answer corpus-wide questions, what indexing really costs, and&#x2026;Continue reading on Towards AI »",
       "source": "Other",
       "category": "tech",
-      "url": "https://pub.towardsai.net/top-7-ai-developer-tools-you-should-be-using-in-2027-aa0860014214?source=rss----98111c9905da---4",
-      "pubDate": "Tue, 01 Dec 2026 12:31:01 GMT"
+      "url": "https://pub.towardsai.net/day-51-100-microsoft-graphrag-global-questions-that-vector-search-cant-answer-7d5f939ca520?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 12:31:02 GMT"
     },
     {
-      "headline": "8 AI Agent Frameworks Every Developer Should Explore in 2026",
-      "deck": "My top picks for building smarter AI agents, comparing their strengths, limitations, and the projects they&#x2019;re best suited for.Continue reading on Towards AI »",
+      "headline": "Can AI Do Research Synthesis? Affinity Mapping With an LLM",
+      "deck": "Two 2025 research preprints on LLMs and qualitative coding, what UX researchers at one large company said about using AI to synthesize&#x2026;Continue reading on Towards AI »",
       "source": "Other",
       "category": "tech",
-      "url": "https://pub.towardsai.net/8-ai-agent-frameworks-every-developer-should-explore-in-2026-ab6eba9439a1?source=rss----98111c9905da---4",
-      "pubDate": "Tue, 01 Dec 2026 12:01:03 GMT"
+      "url": "https://pub.towardsai.net/can-ai-do-research-synthesis-affinity-mapping-with-an-llm-60d50cff1851?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 12:01:03 GMT"
     },
     {
-      "headline": "Raising the stakes for enterprise networks with AI modernization",
-      "deck": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
+      "headline": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+      "deck": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+      "pubDate": "Wed, 02 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "headline": "Ember Mug 3 Review (2026): Bigger Than Ever",
+      "deck": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/review/review-ember-mug-3/",
+      "pubDate": "Wed, 02 Dec 2026 11:33:00 +0000"
+    },
+    {
+      "headline": "The Best Movies to See in Theaters Right Now",
+      "deck": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
+      "pubDate": "Wed, 02 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "headline": "9 Great Video Games You Might Have Missed This Year",
+      "deck": "There’s more to life than GTA VI. Check out these overlooked gems released in 2026.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
+      "pubDate": "Wed, 02 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "headline": "The 15 Best Books on Kindle+ Right Now",
+      "deck": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
+      "pubDate": "Wed, 02 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "headline": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "deck": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "headline": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "deck": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conve",
       "source": "MIT Tech Review",
       "category": "tech",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000"
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0000"
     },
     {
-      "headline": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+      "headline": "TurboTax Full Service Coupons This December 2026",
+      "deck": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "headline": "20% Off Brooks Promo Code | December 2026",
+      "deck": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/brooks-promo-code/",
+      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "headline": "Office Depot Coupons: $20 Off December 2026",
+      "deck": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/office-depot-promo-codes/",
+      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "headline": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+      "deck": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/hostgator-coupon/",
+      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000"
+    },
+    {
+      "headline": "Agentic AI in Action Part 34: How Good Is Your Agent? Let Snowflake CoCo Grade It",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/agentic-ai-in-action-part-34-how-good-is-your-agent-let-snowflake-coco-grade-it-6d9ebb7f2af0?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 04:13:00 GMT"
+    },
+    {
+      "headline": "Anthropic Just Quietly Dropped 6 Beta Products and Most People Are Using Zero of Them.",
+      "deck": "Claude Sheets, Whiteboards, Data and Meetings arrived within a few days in November. Individually they look like features. Together they&#x2026;Continue reading on Towards AI »",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/anthropic-just-quietly-dropped-6-beta-products-and-most-people-are-using-zero-of-them-22557b8815e8?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:19 GMT"
+    },
+    {
+      "headline": "Beyond Effective Sample Size: Learning Finite-Sample Risk for Importance Sampling",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/beyond-effective-sample-size-learning-finite-sample-risk-for-importance-sampling-a5a5ff1699a2?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:17 GMT"
+    },
+    {
+      "headline": "Can the Shape of Data Predict Where a Classifier’s Decision Boundary Is?",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/can-the-shape-of-data-predict-where-a-classifiers-decision-boundary-is-06e0afc92c74?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:16 GMT"
+    },
+    {
+      "headline": "Building LocalPill: A Local-First Voice Layer and Visual Memory Assistant for Windows",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/building-localpill-a-local-first-voice-layer-and-visual-memory-assistant-for-windows-e5ce2e6c6dcd?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:14 GMT"
+    },
+    {
+      "headline": "I Replaced a $500 Ghostwriter with AI Content Pipeline for My Startup",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/i-replaced-a-500-ghostwriter-with-ai-content-pipeline-for-my-startup-2fc45bd159fd?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:12 GMT"
+    },
+    {
+      "headline": "Which Pull Requests Should Claude Ship Approve?",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/which-pull-requests-should-claude-ship-approve-35b9bfb4d569?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:10 GMT"
+    },
+    {
+      "headline": "Math for Machine Learning",
+      "deck": "Vectors, matrices, gradients, curvature, probability, and cross-entropy.Continue reading on Towards AI »",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/math-for-machine-learning-5df642a197b0?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 02 Dec 2026 03:23:07 GMT"
+    },
+    {
+      "headline": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+      "deck": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+      "pubDate": "Wed, 02 Dec 2026 01:15:44 +0000"
+    },
+    {
+      "headline": "The unfolding Jensen Huang scandal: a timeline",
+      "deck": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch",
+      "category": "ai",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "pubDate": "Tue, 01 Dec 2026 23:45:58 +0000"
+    },
+    {
+      "headline": "You can now use Claude by talking to your Apple Watch",
+      "deck": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "source": "TechCrunch",
+      "category": "ai",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000"
+    },
+    {
+      "headline": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+      "deck": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/gallery/best-samsung-phones/",
+      "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000"
+    },
+    {
+      "headline": "Say it out loud: The answer to one of design’s most pressing problems",
+      "deck": "How the ironies of automation are changing design, and how to solve itContinue reading on UX Collective »",
+      "source": "UX Collective",
+      "category": "ux",
+      "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+      "pubDate": "Tue, 01 Dec 2026 22:49:53 GMT"
+    },
+    {
+      "headline": "You’re living in a networking event that never ends",
       "deck": "",
       "source": "UX Collective",
       "category": "ux",
-      "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
-      "pubDate": "Tue, 01 Dec 2026 11:50:45 GMT"
+      "url": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+      "pubDate": "Tue, 01 Dec 2026 22:49:37 GMT"
     },
     {
-      "headline": "Do AI models design apps that look native?",
-      "deck": "",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
-      "pubDate": "Tue, 01 Dec 2026 11:49:27 GMT"
-    },
-    {
-      "headline": "When GenAIs color brew for color deficiency",
-      "deck": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for&#x2026;Continue reading on UX Collective »",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
-      "pubDate": "Tue, 01 Dec 2026 11:49:00 GMT"
-    },
-    {
-      "headline": "If You Only Read One Book About Shitty Men, Make It This",
-      "deck": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
-      "pubDate": "Tue, 01 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "headline": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-      "deck": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-      "deck": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "deck": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "pubDate": "Tue, 01 Dec 2026 10:30:00 +0000"
-    },
-    {
-      "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "deck": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of spec",
-      "source": "MIT Tech Review",
-      "category": "tech",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "pubDate": "Tue, 01 Dec 2026 10:25:16 +0000"
-    },
-    {
-      "headline": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "deck": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-      "source": "Smashing Magazine",
-      "category": "ux",
-      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "pubDate": "Tue, 01 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "headline": "Ikea Flips Out With a New $71 Kulturell Speaker",
-      "deck": "The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
-      "pubDate": "Tue, 01 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "headline": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
-      "deck": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "deck": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
       "source": "TechCrunch",
       "category": "ai",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "pubDate": "Tue, 01 Dec 2026 08:30:00 +0000"
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "pubDate": "Tue, 01 Dec 2026 21:31:12 +0000"
     },
     {
-      "headline": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "deck": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "deck": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
       "source": "TechCrunch",
       "category": "ai",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000"
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "pubDate": "Tue, 01 Dec 2026 21:21:29 +0000"
     },
     {
-      "headline": "Loop Earplugs Discount Codes: 25% Off",
-      "deck": "Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/loop-earplugs-discount-code/",
-      "pubDate": "Tue, 01 Dec 2026 06:00:00 +0000"
-    },
-    {
-      "headline": "Uber Eats Promo Codes: $15 Off│December 2026",
-      "deck": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/uber-eats-promo-code/",
-      "pubDate": "Tue, 01 Dec 2026 06:00:00 +0000"
-    },
-    {
-      "headline": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "deck": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create s",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "deck": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the g",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "deck": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where ext",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "deck": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "deck": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to p",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "deck": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting bench",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35160",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "deck": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "deck": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial abili",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "deck": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the ",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-      "deck": "arXiv:2611.35247v1 Announce Type: new Abstract: Language models can turn the terse output of telemetry detectors into explanations an operator reads in passing, but they can also name the wrong cause, quote a number that",
-      "source": "arXiv",
-      "category": "academic",
-      "url": "https://arxiv.org/abs/2611.35247",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500"
-    },
-    {
-      "headline": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
-      "deck": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "headline": "There&#8217;s a lot of open-source robotics data all of a sudden",
+      "deck": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
       "source": "TechCrunch",
       "category": "ai",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000"
-    },
-    {
-      "headline": "OpenAI&#8217;s latest model cracked a historical mystery. That&#8217;s a warning for the future.",
-      "deck": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000"
-    },
-    {
-      "headline": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "deck": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000"
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "pubDate": "Tue, 01 Dec 2026 20:50:04 +0000"
     }
   ]
 }
