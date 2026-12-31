@@ -1,110 +1,14 @@
 {
-  "generated_at": "2026-12-30T00:00:05.479Z",
+  "generated_at": "2026-12-31T00:00:04.550Z",
   "count": 50,
   "articles": [
-    {
-      "headline": "The Wax and the Wane of the Web",
-      "deck": "I offer a single bit of advice to friends and family when they become new parents: When you start to think that you’ve got everything figured out, everything will change. Just as you start to get the hang of feedings, di",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/the-wax-and-the-wane-of-the-web/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Opportunities for AI in Accessibility",
-      "deck": "In reading Joe Dolson’s recent piece on the intersection of AI and accessibility, I absolutely appreciated the skepticism that he has for AI in general as well as for the ways that many have been using it. In fact, I’m v",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "I am a creative.",
-      "deck": "I am a creative. What I do is alchemy. It is a mystery. I do not so much do it, as let it be done through me. I am a creative. Not all creative people like this label. Not all see themselves this way. Some creative peopl",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/i-am-a-creative/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Humility: An Essential Value",
-      "deck": "Humility, a designer’s essential value—that has a nice ring to it. What about humility, an office manager’s essential value? Or a dentist’s? Or a librarian’s? They all sound great. When humility is our guiding light, the",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/humility-an-essential-value/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Personalization Pyramid: A Framework for Designing with User Data",
-      "deck": "As a UX professional in today’s data-driven landscape, it’s increasingly likely that you’ve been asked to design a personalized digital experience, whether it’s a public website, user portal, or native application. Yet w",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/personalization-pyramid/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Mobile-First CSS: Is It Time for a Rethink?",
-      "deck": "The mobile-first design methodology is great—it focuses on what really matters to the user, it’s well-practiced, and it’s been a common design pattern for years. So developing your CSS mobile-first should also be great, ",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/mobile-first-css-is-it-time-for-a-rethink/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Designers, (Re)define Success First",
-      "deck": "About two and a half years ago, I introduced the idea of daily ethical design. It was born out of my frustration with the many obstacles to achieving design that’s usable and equitable; protects people’s privacy, agency,",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/redefine-success-first/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Breaking Out of the Box",
-      "deck": "CSS is about styling boxes. In fact, the whole web is made of boxes, from the browser viewport to elements on a page. But every once in a while a new feature comes along that makes us rethink our design approach. Round d",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/breaking-out-of-the-box/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "How to Sell UX Research with Two Simple Questions",
-      "deck": "Do you find yourself designing screens with only a vague idea of how the things on the screen relate to the things elsewhere in the system? Do you leave stakeholder meetings with unclear directives that often seem to con",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/how-to-sell-ux-research/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "A Content Model Is Not a Design System",
-      "deck": "Do you remember when having a great website was enough? Now, people are getting answers from Siri, Google search snippets, and mobile apps, not just our websites. Forward-thinking organizations have adopted an omnichanne",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/a-content-model-is-not-a-design-system/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Design for Safety, An Excerpt",
-      "deck": "Antiracist economist Kim Crayton says that “intention without strategy is chaos.” We’ve discussed how our biases, assumptions, and inattention toward marginalized and vulnerable groups lead to dangerous and unethical tec",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/design-for-safety-excerpt/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
-    {
-      "headline": "Sustainable Web Design, An Excerpt",
-      "deck": "In the 1950s, many in the elite running community had begun to believe it wasn’t possible to run a mile in less than four minutes. Runners had been attempting it since the late 19th century and were beginning to draw the",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/sustainable-web-design-excerpt/",
-      "pubDate": "2026-12-30T00:00:05.451Z"
-    },
     {
       "headline": "Designed for a Dead Language",
       "deck": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In 1788, Prussia introduced ",
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "Good designers, bad websites: a proposal",
@@ -112,7 +16,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "Design for Amiability: Lessons from Vienna",
@@ -120,7 +24,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "Design Dialects: Breaking the Rules, Not the System",
@@ -128,7 +32,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "An Holistic Framework for Shared Design Leadership",
@@ -136,7 +40,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/an-holistic-framework-for-shared-design-leadership/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "From Beta to Bedrock: Build Products that Stick.",
@@ -144,7 +48,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/from-beta-to-bedrock-build-products-that-stick/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "User Research Is Storytelling",
@@ -152,7 +56,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/user-research-is-storytelling/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
     },
     {
       "headline": "To Ignite a Personalization Practice, Run this Prepersonalization Workshop",
@@ -160,7 +64,207 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/prepersonalization-workshop/",
-      "pubDate": "2026-12-30T00:00:05.450Z"
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "The Wax and the Wane of the Web",
+      "deck": "I offer a single bit of advice to friends and family when they become new parents: When you start to think that you’ve got everything figured out, everything will change. Just as you start to get the hang of feedings, di",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/the-wax-and-the-wane-of-the-web/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Opportunities for AI in Accessibility",
+      "deck": "In reading Joe Dolson’s recent piece on the intersection of AI and accessibility, I absolutely appreciated the skepticism that he has for AI in general as well as for the ways that many have been using it. In fact, I’m v",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "I am a creative.",
+      "deck": "I am a creative. What I do is alchemy. It is a mystery. I do not so much do it, as let it be done through me. I am a creative. Not all creative people like this label. Not all see themselves this way. Some creative peopl",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/i-am-a-creative/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Humility: An Essential Value",
+      "deck": "Humility, a designer’s essential value—that has a nice ring to it. What about humility, an office manager’s essential value? Or a dentist’s? Or a librarian’s? They all sound great. When humility is our guiding light, the",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/humility-an-essential-value/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Personalization Pyramid: A Framework for Designing with User Data",
+      "deck": "As a UX professional in today’s data-driven landscape, it’s increasingly likely that you’ve been asked to design a personalized digital experience, whether it’s a public website, user portal, or native application. Yet w",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/personalization-pyramid/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Mobile-First CSS: Is It Time for a Rethink?",
+      "deck": "The mobile-first design methodology is great—it focuses on what really matters to the user, it’s well-practiced, and it’s been a common design pattern for years. So developing your CSS mobile-first should also be great, ",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/mobile-first-css-is-it-time-for-a-rethink/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Designers, (Re)define Success First",
+      "deck": "About two and a half years ago, I introduced the idea of daily ethical design. It was born out of my frustration with the many obstacles to achieving design that’s usable and equitable; protects people’s privacy, agency,",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/redefine-success-first/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Breaking Out of the Box",
+      "deck": "CSS is about styling boxes. In fact, the whole web is made of boxes, from the browser viewport to elements on a page. But every once in a while a new feature comes along that makes us rethink our design approach. Round d",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/breaking-out-of-the-box/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "How to Sell UX Research with Two Simple Questions",
+      "deck": "Do you find yourself designing screens with only a vague idea of how the things on the screen relate to the things elsewhere in the system? Do you leave stakeholder meetings with unclear directives that often seem to con",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/how-to-sell-ux-research/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "A Content Model Is Not a Design System",
+      "deck": "Do you remember when having a great website was enough? Now, people are getting answers from Siri, Google search snippets, and mobile apps, not just our websites. Forward-thinking organizations have adopted an omnichanne",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/a-content-model-is-not-a-design-system/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Design for Safety, An Excerpt",
+      "deck": "Antiracist economist Kim Crayton says that “intention without strategy is chaos.” We’ve discussed how our biases, assumptions, and inattention toward marginalized and vulnerable groups lead to dangerous and unethical tec",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/design-for-safety-excerpt/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "Sustainable Web Design, An Excerpt",
+      "deck": "In the 1950s, many in the elite running community had begun to believe it wasn’t possible to run a mile in less than four minutes. Runners had been attempting it since the late 19th century and were beginning to draw the",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/sustainable-web-design-excerpt/",
+      "pubDate": "2026-12-31T00:00:04.522Z"
+    },
+    {
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "deck": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "source": "TechCrunch",
+      "category": "ai",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000"
+    },
+    {
+      "headline": "TAI #233: Astra 6.3 and Opus 5.6 Are Changing How We Work Again",
+      "deck": "",
+      "source": "Other",
+      "category": "tech",
+      "url": "https://pub.towardsai.net/tai-233-astra-6-3-and-opus-5-6-are-changing-how-we-work-again-1d15874027ba?source=rss----98111c9905da---4",
+      "pubDate": "Wed, 30 Dec 2026 15:01:02 GMT"
+    },
+    {
+      "headline": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "deck": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "headline": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "deck": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "headline": "Focal Diva Mezza Utopia Review: A Class of One",
+      "deck": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "deck": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "headline": "The Year That MAHA Crashed and Burned",
+      "deck": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "headline": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "deck": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "pubDate": "Wed, 30 Dec 2026 10:30:00 +0000"
+    },
+    {
+      "headline": "Job titles of the future: Neural implant trainer",
+      "deck": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
+      "source": "MIT Tech Review",
+      "category": "tech",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "headline": "Here are the climate highs and lows of 2026",
+      "deck": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
+      "source": "MIT Tech Review",
+      "category": "tech",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "headline": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "deck": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief ",
+      "source": "MIT Tech Review",
+      "category": "tech",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "headline": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "deck": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "deck": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "source": "TechCrunch",
+      "category": "ai",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000"
     },
     {
       "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -297,110 +401,6 @@
       "category": "tech",
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "headline": "The Worst Hacks of 2026",
-      "deck": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "headline": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-      "deck": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibilit",
-      "source": "Smashing Magazine",
-      "category": "ux",
-      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
-      "pubDate": "Tue, 29 Dec 2026 10:00:00 GMT"
-    },
-    {
-      "headline": "Reinforcement Learning from Human Feedback (RLHF), Explained Simply",
-      "deck": "",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/reinforcement-learning-from-human-feedback-rlhf-explained-simply-715260d90b6f?source=rss----98111c9905da---4",
-      "pubDate": "Tue, 29 Dec 2026 00:01:02 GMT"
-    },
-    {
-      "headline": "A Day Between Patch and Exploit: NemesIIS, AI-Found Vulnerabilities and .NET Teams",
-      "deck": "",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/a-day-between-patch-and-exploit-nemesiis-ai-found-vulnerabilities-and-net-teams-453cdc8720bd?source=rss----98111c9905da---4",
-      "pubDate": "Mon, 28 Dec 2026 23:01:02 GMT"
-    },
-    {
-      "headline": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "deck": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000"
-    },
-    {
-      "headline": "Average Saving, Median Penalty: Choosing a Prompt Cache TTL from Your Own Pauses",
-      "deck": "",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/average-saving-median-penalty-choosing-a-prompt-cache-ttl-from-your-own-pauses-c8df1de87a60?source=rss----98111c9905da---4",
-      "pubDate": "Mon, 28 Dec 2026 22:01:02 GMT"
-    },
-    {
-      "headline": "Can a word-guessing game keep AI under control?",
-      "deck": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000"
-    },
-    {
-      "headline": "Revisiting “The Ontology of Madonna”: What is AWS Context really about?",
-      "deck": "",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/revisiting-the-ontology-of-madonna-what-is-aws-context-really-about-a7d1a22451d7?source=rss----98111c9905da---4",
-      "pubDate": "Mon, 28 Dec 2026 21:01:02 GMT"
-    },
-    {
-      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "deck": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000"
-    },
-    {
-      "headline": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-      "deck": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
-      "pubDate": "Mon, 28 Dec 2026 20:11:43 +0000"
-    },
-    {
-      "headline": "Markov Chains: The Mathematics Behind Predicting What Happens Next",
-      "deck": "How probability, matrix multiplication, and random walks connect recommendation engines, Google PageRank, and language models.Continue reading on Towards AI »",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/markov-chains-the-mathematics-behind-predicting-what-happens-next-8b5d25b04c95?source=rss----98111c9905da---4",
-      "pubDate": "Mon, 28 Dec 2026 20:01:01 GMT"
-    },
-    {
-      "headline": "10 Plugins That Will 10x Your Claude",
-      "deck": "Claude AI models and Claude Code are becoming smarter and more powerful with every new release. But even the smartest AI model has&#x2026;Continue reading on UX Planet »",
-      "source": "UX Planet",
-      "category": "ux",
-      "url": "https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4",
-      "pubDate": "Mon, 28 Dec 2026 19:50:41 GMT"
-    },
-    {
-      "headline": "An AI Found More Than 100 Hidden Security Holes in Two Days",
-      "deck": "Google says five teams did it with a model you can&#x2019;t use. The finding was fast. Almost everything that has to happen next is still slow.Continue reading on Towards AI »",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/an-ai-found-more-than-100-hidden-security-holes-in-two-days-6c8a72e4b45c?source=rss----98111c9905da---4",
-      "pubDate": "Mon, 28 Dec 2026 19:01:02 GMT"
     }
   ]
 }
