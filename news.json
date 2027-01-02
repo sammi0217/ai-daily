@@ -1,70 +1,14 @@
 {
-  "generated_at": "2027-01-01T00:00:04.508Z",
+  "generated_at": "2027-01-02T00:00:02.363Z",
   "count": 50,
   "articles": [
-    {
-      "headline": "Designed for a Dead Language",
-      "deck": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In 1788, Prussia introduced ",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/designed-for-a-dead-language/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "Good designers, bad websites: a proposal",
-      "deck": "I want to discuss accessibility because it is the most important thing for making websites. Other A List Apart articles give you innovation and insight. This article will give you homework. These are just my personal vie",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "Design for Amiability: Lessons from Vienna",
-      "deck": "Today’s web is not always an amiable place. Sites greet you with a popover that demands assent to their cookie policy, and leave you with Taboola ads promising “One Weird Trick!” to cure your ailments. Social media sites",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "Design Dialects: Breaking the Rules, Not the System",
-      "deck": "&#8220;Language is not merely a set of unrelated sounds, clauses, rules, and meanings; it is a totally coherent system bound to context and behavior.&#8221; — Kenneth L. Pike The web has accents. So should our design sys",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "An Holistic Framework for Shared Design Leadership",
-      "deck": "Picture this: You’re in a meeting room at your tech company, and two people are having what looks like the same conversation about the same design problem. One is talking about whether the team has the right skills to ta",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/an-holistic-framework-for-shared-design-leadership/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "From Beta to Bedrock: Build Products that Stick.",
-      "deck": "As a product builder over too many years to mention, I&#8217;ve lost count of the number of times I&#8217;ve seen promising ideas go from zero to hero in a few weeks, only to fizzle out within months. Financial products,",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/from-beta-to-bedrock-build-products-that-stick/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
-    {
-      "headline": "User Research Is Storytelling",
-      "deck": "Ever since I was a boy, I’ve been fascinated with movies. I loved the characters and the excitement—but most of all the stories. I wanted to be an actor. And I believed that I’d get to do the things that Indiana Jones di",
-      "source": "A List Apart",
-      "category": "ux",
-      "url": "https://alistapart.com/article/user-research-is-storytelling/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
-    },
     {
       "headline": "To Ignite a Personalization Practice, Run this Prepersonalization Workshop",
       "deck": "Picture this. You’ve joined a squad at your company that’s designing new product features with an emphasis on automation or AI. Or your company has just implemented a personalization engine. Either way, you’re designing ",
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/prepersonalization-workshop/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "The Wax and the Wane of the Web",
@@ -72,7 +16,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/the-wax-and-the-wane-of-the-web/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Opportunities for AI in Accessibility",
@@ -80,7 +24,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "I am a creative.",
@@ -88,7 +32,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/i-am-a-creative/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Humility: An Essential Value",
@@ -96,7 +40,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/humility-an-essential-value/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Personalization Pyramid: A Framework for Designing with User Data",
@@ -104,7 +48,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/personalization-pyramid/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Mobile-First CSS: Is It Time for a Rethink?",
@@ -112,7 +56,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/mobile-first-css-is-it-time-for-a-rethink/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Designers, (Re)define Success First",
@@ -120,7 +64,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/redefine-success-first/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Breaking Out of the Box",
@@ -128,7 +72,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/breaking-out-of-the-box/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "How to Sell UX Research with Two Simple Questions",
@@ -136,7 +80,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/how-to-sell-ux-research/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "A Content Model Is Not a Design System",
@@ -144,7 +88,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/a-content-model-is-not-a-design-system/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Design for Safety, An Excerpt",
@@ -152,7 +96,7 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/design-for-safety-excerpt/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
       "headline": "Sustainable Web Design, An Excerpt",
@@ -160,15 +104,271 @@
       "source": "A List Apart",
       "category": "ux",
       "url": "https://alistapart.com/article/sustainable-web-design-excerpt/",
-      "pubDate": "2027-01-01T00:00:04.473Z"
+      "pubDate": "2027-01-02T00:00:02.324Z"
     },
     {
-      "headline": "Gems, games and guilt: my year of Duolingo",
+      "headline": "Designed for a Dead Language",
+      "deck": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In 1788, Prussia introduced ",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/designed-for-a-dead-language/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "Good designers, bad websites: a proposal",
+      "deck": "I want to discuss accessibility because it is the most important thing for making websites. Other A List Apart articles give you innovation and insight. This article will give you homework. These are just my personal vie",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "Design for Amiability: Lessons from Vienna",
+      "deck": "Today’s web is not always an amiable place. Sites greet you with a popover that demands assent to their cookie policy, and leave you with Taboola ads promising “One Weird Trick!” to cure your ailments. Social media sites",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "Design Dialects: Breaking the Rules, Not the System",
+      "deck": "&#8220;Language is not merely a set of unrelated sounds, clauses, rules, and meanings; it is a totally coherent system bound to context and behavior.&#8221; — Kenneth L. Pike The web has accents. So should our design sys",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "An Holistic Framework for Shared Design Leadership",
+      "deck": "Picture this: You’re in a meeting room at your tech company, and two people are having what looks like the same conversation about the same design problem. One is talking about whether the team has the right skills to ta",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/an-holistic-framework-for-shared-design-leadership/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "From Beta to Bedrock: Build Products that Stick.",
+      "deck": "As a product builder over too many years to mention, I&#8217;ve lost count of the number of times I&#8217;ve seen promising ideas go from zero to hero in a few weeks, only to fizzle out within months. Financial products,",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/from-beta-to-bedrock-build-products-that-stick/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "User Research Is Storytelling",
+      "deck": "Ever since I was a boy, I’ve been fascinated with movies. I loved the characters and the excitement—but most of all the stories. I wanted to be an actor. And I believed that I’d get to do the things that Indiana Jones di",
+      "source": "A List Apart",
+      "category": "ux",
+      "url": "https://alistapart.com/article/user-research-is-storytelling/",
+      "pubDate": "2027-01-02T00:00:02.323Z"
+    },
+    {
+      "headline": "Authenticity is nice until it becomes inconvenient",
       "deck": "",
       "source": "UX Collective",
       "category": "ux",
-      "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
-      "pubDate": "Thu, 31 Dec 2026 22:56:45 GMT"
+      "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+      "pubDate": "Fri, 01 Jan 2027 23:27:59 GMT"
+    },
+    {
+      "headline": "How to regain control of your feed if you’re sticking with social media",
+      "deck": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source": "TechCrunch",
+      "category": "ai",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000"
+    },
+    {
+      "headline": "UX Quiz: 2026 Year in Review",
+      "deck": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+      "source": "Nielsen Norman Group",
+      "category": "ux",
+      "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "pubDate": "Fri, 01 Jan 2027 18:00:00 +0000"
+    },
+    {
+      "headline": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "deck": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "pubDate": "Fri, 01 Jan 2027 12:00:00 +0000"
+    },
+    {
+      "headline": "Best Humidifier for Home, Travel & More (2026)",
+      "deck": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "pubDate": "Fri, 01 Jan 2027 11:34:00 +0000"
+    },
+    {
+      "headline": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "deck": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "pubDate": "Fri, 01 Jan 2027 11:09:00 +0000"
+    },
+    {
+      "headline": "The 17 Best EVs Coming in 2027",
+      "deck": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "pubDate": "Fri, 01 Jan 2027 10:30:00 +0000"
+    },
+    {
+      "headline": "Until breathing feels good",
+      "deck": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he",
+      "source": "MIT Tech Review",
+      "category": "tech",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "pubDate": "Fri, 01 Jan 2027 10:00:00 +0000"
+    },
+    {
+      "headline": "How to Start (and Keep) a Healthy Habit (2027)",
+      "deck": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "pubDate": "Fri, 01 Jan 2027 10:00:00 +0000"
+    },
+    {
+      "headline": "Columbia Promo Codes: 15% Off | January 2027",
+      "deck": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Peacock Promo Codes: 40% Off January 2027",
+      "deck": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "deck": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Paramount+ Coupon Codes and Deals for January 2027",
+      "deck": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "B&H Photo Promo Codes and Deals This January 2027",
+      "deck": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Chewy Promo Codes: 50% Off January 2027",
+      "deck": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more January 2027 discounts.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Dell Coupon Codes: 20% Off for January 2027",
+      "deck": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "50% Off DoorDash Promo Code | January 2027",
+      "deck": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "deck": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "TurboTax Full Service Coupons This January 2027",
+      "deck": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Disney Plus Discount Codes: 52% Off January 2027",
+      "deck": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "30% Off Canon Promo Codes | January 2026",
+      "deck": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "eBay Coupons: 20% Off in January 2027",
+      "deck": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/ebay-coupon-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "20% Off Samsung Promo Code | January 2027",
+      "deck": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/samsung-promo-codes/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Squarespace Promo Codes: 20% Off in January 2027",
+      "deck": "Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/squarespace-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Whoop Promo Codes: 20% Off This January 2027",
+      "deck": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/whoop-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
+    },
+    {
+      "headline": "Dyson Promo Codes: 25% Off in January 2027",
+      "deck": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+      "source": "Wired",
+      "category": "tech",
+      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0000"
     },
     {
       "headline": "AI is coming up with math that even experts find strange",
@@ -187,126 +387,6 @@
       "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000"
     },
     {
-      "headline": "6 App Settings I Changed for a Better New Year",
-      "deck": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "pubDate": "Thu, 31 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "headline": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "deck": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "headline": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "deck": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "pubDate": "Thu, 31 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "headline": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "deck": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "pubDate": "Thu, 31 Dec 2026 11:15:00 +0000"
-    },
-    {
-      "headline": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "deck": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "deck": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "deck": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "pubDate": "Thu, 31 Dec 2026 10:30:00 +0000"
-    },
-    {
-      "headline": "Five delusional but intoxicatingly liberating goals to set in 2027",
-      "deck": "New Year&#x2019;s goals for writers (UX or otherwise) who&#x2019;d like to keep their jobs, brains, souls.Continue reading on UX Collective »",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
-      "pubDate": "Thu, 31 Dec 2026 10:24:27 GMT"
-    },
-    {
-      "headline": "Designing for intentionality in the post-interface era",
-      "deck": "When software stops waiting for us to interact, what should designers design?Continue reading on UX Collective »",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
-      "pubDate": "Thu, 31 Dec 2026 10:22:47 GMT"
-    },
-    {
-      "headline": "Beyond the interface: how AI is rewriting UX",
-      "deck": "",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
-      "pubDate": "Thu, 31 Dec 2026 10:22:13 GMT"
-    },
-    {
-      "headline": "Nobody knows anything",
-      "deck": "",
-      "source": "UX Collective",
-      "category": "ux",
-      "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
-      "pubDate": "Thu, 31 Dec 2026 10:21:23 GMT"
-    },
-    {
-      "headline": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "deck": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
-      "pubDate": "Thu, 31 Dec 2026 10:15:00 +0000"
-    },
-    {
-      "headline": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
-      "deck": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
-      "pubDate": "Thu, 31 Dec 2026 10:01:00 +0000"
-    },
-    {
-      "headline": "How Copenhagen charts a path forward for clean shipping",
-      "deck": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s la",
-      "source": "MIT Tech Review",
-      "category": "tech",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "headline": "The QR Code Backlash Is Back",
-      "deck": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
-      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000"
-    },
-    {
       "headline": "How to get the AI pop-ups in your Google Docs to go away",
       "deck": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "source": "TechCrunch",
@@ -315,92 +395,12 @@
       "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000"
     },
     {
-      "headline": "TAI #233: Astra 6.3 and Opus 5.6 Are Changing How We Work Again",
-      "deck": "",
-      "source": "Other",
-      "category": "tech",
-      "url": "https://pub.towardsai.net/tai-233-astra-6-3-and-opus-5-6-are-changing-how-we-work-again-1d15874027ba?source=rss----98111c9905da---4",
-      "pubDate": "Wed, 30 Dec 2026 15:01:02 GMT"
-    },
-    {
-      "headline": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "deck": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "headline": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-      "deck": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-      "pubDate": "Wed, 30 Dec 2026 11:30:00 +0000"
-    },
-    {
-      "headline": "Focal Diva Mezza Utopia Review: A Class of One",
-      "deck": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "deck": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "The Year That MAHA Crashed and Burned",
-      "deck": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "headline": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-      "deck": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-      "source": "Wired",
-      "category": "tech",
-      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-      "pubDate": "Wed, 30 Dec 2026 10:30:00 +0000"
-    },
-    {
-      "headline": "Job titles of the future: Neural implant trainer",
-      "deck": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlie",
-      "source": "MIT Tech Review",
-      "category": "tech",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "headline": "Here are the climate highs and lows of 2026",
-      "deck": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening",
-      "source": "MIT Tech Review",
-      "category": "tech",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000"
-    },
-    {
       "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "deck": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "source": "TechCrunch",
       "category": "ai",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000"
-    },
-    {
-      "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "deck": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "source": "TechCrunch",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000"
     }
   ]
 }
